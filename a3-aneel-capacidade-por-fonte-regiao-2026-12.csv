@@ -1,0 +1,30 @@
+fonte_sigla;fonte;regiao;capacidade_GW;data_referencia
+UHE;Hidrelétrica (UHE);Norte;32,81;2026-12-01
+UHE;Hidrelétrica (UHE);Nordeste;11,979;2026-12-01
+UHE;Hidrelétrica (UHE);Centro-Oeste;7,424;2026-12-01
+UHE;Hidrelétrica (UHE);Sudeste;28,431;2026-12-01
+UHE;Hidrelétrica (UHE);Sul;22,595;2026-12-01
+UTE;Termelétrica (UTE);Norte;4,65;2026-12-01
+UTE;Termelétrica (UTE);Nordeste;11,229;2026-12-01
+UTE;Termelétrica (UTE);Centro-Oeste;5,88;2026-12-01
+UTE;Termelétrica (UTE);Sudeste;22,602;2026-12-01
+UTE;Termelétrica (UTE);Sul;5,194;2026-12-01
+EOL;Eólica (EOL);Nordeste;33,358;2026-12-01
+EOL;Eólica (EOL);Sudeste;0,028;2026-12-01
+EOL;Eólica (EOL);Sul;2,304;2026-12-01
+UFV;Solar fotovoltaica (UFV);Norte;0,053;2026-12-01
+UFV;Solar fotovoltaica (UFV);Nordeste;12,311;2026-12-01
+UFV;Solar fotovoltaica (UFV);Centro-Oeste;1,299;2026-12-01
+UFV;Solar fotovoltaica (UFV);Sudeste;10,062;2026-12-01
+UFV;Solar fotovoltaica (UFV);Sul;0,125;2026-12-01
+PCH;Pequena central hidrelétrica (PCH);Norte;0,404;2026-12-01
+PCH;Pequena central hidrelétrica (PCH);Nordeste;0,104;2026-12-01
+PCH;Pequena central hidrelétrica (PCH);Centro-Oeste;1,963;2026-12-01
+PCH;Pequena central hidrelétrica (PCH);Sudeste;1,574;2026-12-01
+PCH;Pequena central hidrelétrica (PCH);Sul;2,064;2026-12-01
+UTN;Nuclear (UTN);Sudeste;1,99;2026-12-01
+CGH;Micro e minigeradora (CGH);Norte;0,058;2026-12-01
+CGH;Micro e minigeradora (CGH);Nordeste;0,026;2026-12-01
+CGH;Micro e minigeradora (CGH);Centro-Oeste;0,115;2026-12-01
+CGH;Micro e minigeradora (CGH);Sudeste;0,285;2026-12-01
+CGH;Micro e minigeradora (CGH);Sul;0,461;2026-12-01
